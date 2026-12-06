@@ -1,0 +1,825 @@
+{
+  "generatedAt": "2026-11-19T00:51:22.395Z",
+  "source": "https://github.com/trending?since=daily",
+  "period": "daily",
+  "status": "success",
+  "coverage": {
+    "researched": 2,
+    "pendingResearch": [
+      "cursor/plugins",
+      "HKUDS/CLI-Anything",
+      "mvanhorn/last30days-skill",
+      "getarcaneapp/arcane",
+      "NVIDIA/SkillEvaluator",
+      "nvm-sh/nvm",
+      "astral-sh/uv",
+      "google-research/paper-orchestra",
+      "google-labs-code/stitch-skills",
+      "sveltejs/svelte",
+      "jquery/jquery",
+      "appwrite/appwrite",
+      "openvinotoolkit/openvino",
+      "DeanChensj/jiangshan-map",
+      "n8n-io/n8n",
+      "solidjs/solid",
+      "punkpeye/awesome-mcp-servers"
+    ],
+    "metadataFailures": []
+  },
+  "repositories": [
+    {
+      "rank": 1,
+      "fullName": "cursor/plugins",
+      "owner": "cursor",
+      "name": "plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 17201,
+      "forks": 1896,
+      "starsToday": 314,
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "updatedAt": "2026-11-18T12:24:36Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "plugins",
+        "summary": "Cursor plugin specification and official plugins。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 314 Star",
+          "主要使用 TypeScript，当前累计 17,201 Star",
+          "公开元数据未识别到许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    },
+    {
+      "rank": 2,
+      "fullName": "HKUDS/CLI-Anything",
+      "owner": "HKUDS",
+      "name": "CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars": 59739,
+      "forks": 5427,
+      "starsToday": 389,
+      "license": "Apache-2.0",
+      "topics": [],
+      "homepage": "https://clianything.cc/",
+      "updatedAt": "2026-09-22T02:01:29Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "CLI-Anything",
+        "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 389 Star",
+          "主要使用 Python，当前累计 59,739 Star",
+          "仓库标注 Apache-2.0 许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    },
+    {
+      "rank": 3,
+      "fullName": "mvanhorn/last30days-skill",
+      "owner": "mvanhorn",
+      "name": "last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "stars": 70007,
+      "forks": 6242,
+      "starsToday": 1059,
+      "license": "MIT",
+      "topics": [
+        "ai-prompts",
+        "ai-skill",
+        "bluesky",
+        "claude",
+        "claude-code",
+        "clawhub",
+        "deep-research",
+        "hackernews"
+      ],
+      "homepage": null,
+      "updatedAt": "2026-11-17T22:37:11Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "last30days-skill",
+        "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 1,059 Star",
+          "主要使用 Python，当前累计 70,007 Star",
+          "仓库标注 MIT 许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    },
+    {
+      "rank": 4,
+      "fullName": "getarcaneapp/arcane",
+      "owner": "getarcaneapp",
+      "name": "arcane",
+      "url": "https://github.com/getarcaneapp/arcane",
+      "description": "Modern Docker Management, Designed for Everyone",
+      "language": "Go",
+      "stars": 9802,
+      "forks": 561,
+      "starsToday": 547,
+      "license": "BSD-3-Clause",
+      "topics": [
+        "compose",
+        "container-management",
+        "containers",
+        "docker",
+        "docker-compose",
+        "docker-management",
+        "go",
+        "self-hosted"
+      ],
+      "homepage": "https://getarcane.app",
+      "updatedAt": "2026-11-19T00:09:31Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "arcane",
+        "summary": "Modern Docker Management, Designed for Everyone。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 547 Star",
+          "主要使用 Go，当前累计 9,802 Star",
+          "仓库标注 BSD-3-Clause 许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    },
+    {
+      "rank": 5,
+      "fullName": "NVIDIA/SkillEvaluator",
+      "owner": "NVIDIA",
+      "name": "SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.",
+      "language": "Python",
+      "stars": 3722,
+      "forks": 517,
+      "starsToday": 312,
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-evaluation",
+        "agent-plugins",
+        "agent-security",
+        "agent-skills",
+        "agentic-ai",
+        "benchmark",
+        "claude-code",
+        "codex"
+      ],
+      "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
+      "updatedAt": "2026-11-18T21:04:10Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "SkillEvaluator",
+        "summary": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 312 Star",
+          "主要使用 Python，当前累计 3,722 Star",
+          "仓库标注 Apache-2.0 许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    },
+    {
+      "rank": 6,
+      "fullName": "nvm-sh/nvm",
+      "owner": "nvm-sh",
+      "name": "nvm",
+      "url": "https://github.com/nvm-sh/nvm",
+      "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
+      "language": "Shell",
+      "stars": 96149,
+      "forks": 10782,
+      "starsToday": 237,
+      "license": "MIT",
+      "topics": [
+        "bash",
+        "install",
+        "lts",
+        "node",
+        "node-js",
+        "nodejs",
+        "nvm",
+        "nvmrc"
+      ],
+      "homepage": null,
+      "updatedAt": "2026-11-18T22:19:08Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "nvm",
+        "summary": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 237 Star",
+          "主要使用 Shell，当前累计 96,149 Star",
+          "仓库标注 MIT 许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    },
+    {
+      "rank": 7,
+      "fullName": "astral-sh/uv",
+      "owner": "astral-sh",
+      "name": "uv",
+      "url": "https://github.com/astral-sh/uv",
+      "description": "An extremely fast Python package and project manager, written in Rust.",
+      "language": "Rust",
+      "stars": 92218,
+      "forks": 3922,
+      "starsToday": 258,
+      "license": "Apache-2.0",
+      "topics": [
+        "packaging",
+        "python",
+        "resolver",
+        "uv"
+      ],
+      "homepage": "https://docs.astral.sh/uv",
+      "updatedAt": "2026-11-19T00:24:53Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "uv",
+        "summary": "An extremely fast Python package and project manager, written in Rust.。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 258 Star",
+          "主要使用 Rust，当前累计 92,218 Star",
+          "仓库标注 Apache-2.0 许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    },
+    {
+      "rank": 8,
+      "fullName": "google-research/paper-orchestra",
+      "owner": "google-research",
+      "name": "paper-orchestra",
+      "url": "https://github.com/google-research/paper-orchestra",
+      "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
+      "language": "Python",
+      "stars": 4282,
+      "forks": 533,
+      "starsToday": 1524,
+      "license": "Apache-2.0",
+      "topics": [
+        "ai-research-assistant",
+        "multi-agent-systems"
+      ],
+      "homepage": "https://yiwen-song.github.io/paper_orchestra/",
+      "updatedAt": "2026-11-15T18:08:08Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "paper-orchestra",
+        "summary": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 1,524 Star",
+          "主要使用 Python，当前累计 4,282 Star",
+          "仓库标注 Apache-2.0 许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    },
+    {
+      "rank": 9,
+      "fullName": "google-labs-code/stitch-skills",
+      "owner": "google-labs-code",
+      "name": "stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 10403,
+      "forks": 1367,
+      "starsToday": 365,
+      "license": "Apache-2.0",
+      "topics": [],
+      "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+      "updatedAt": "2026-11-18T05:00:25Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "stitch-skills",
+        "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 365 Star",
+          "主要使用 TypeScript，当前累计 10,403 Star",
+          "仓库标注 Apache-2.0 许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    },
+    {
+      "rank": 10,
+      "fullName": "sveltejs/svelte",
+      "owner": "sveltejs",
+      "name": "svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "description": "web development for the rest of us",
+      "language": "JavaScript",
+      "stars": 89616,
+      "forks": 6210,
+      "starsToday": 692,
+      "license": "MIT",
+      "topics": [
+        "compiler",
+        "template",
+        "ui"
+      ],
+      "homepage": "https://svelte.dev",
+      "updatedAt": "2026-11-18T23:17:50Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "svelte",
+        "summary": "web development for the rest of us。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 692 Star",
+          "主要使用 JavaScript，当前累计 89,616 Star",
+          "仓库标注 MIT 许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    },
+    {
+      "rank": 11,
+      "fullName": "jquery/jquery",
+      "owner": "jquery",
+      "name": "jquery",
+      "url": "https://github.com/jquery/jquery",
+      "description": "jQuery JavaScript Library",
+      "language": "JavaScript",
+      "stars": 60007,
+      "forks": 20713,
+      "starsToday": 266,
+      "license": "MIT",
+      "topics": [
+        "jquery"
+      ],
+      "homepage": "https://jquery.com",
+      "updatedAt": "2026-11-17T19:00:49Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "jquery",
+        "summary": "jQuery JavaScript Library。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 266 Star",
+          "主要使用 JavaScript，当前累计 60,007 Star",
+          "仓库标注 MIT 许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    },
+    {
+      "rank": 12,
+      "fullName": "appwrite/appwrite",
+      "owner": "appwrite",
+      "name": "appwrite",
+      "url": "https://github.com/appwrite/appwrite",
+      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "language": "TypeScript",
+      "stars": 58228,
+      "forks": 5888,
+      "starsToday": 232,
+      "license": "BSD-3-Clause",
+      "topics": [
+        "android",
+        "appwrite",
+        "backend",
+        "backend-as-a-service",
+        "docker",
+        "firebase",
+        "firewall",
+        "flutter"
+      ],
+      "homepage": "https://appwrite.io",
+      "updatedAt": "2026-11-18T23:45:09Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "appwrite",
+        "summary": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 232 Star",
+          "主要使用 TypeScript，当前累计 58,228 Star",
+          "仓库标注 BSD-3-Clause 许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    },
+    {
+      "rank": 13,
+      "fullName": "openvinotoolkit/openvino",
+      "owner": "openvinotoolkit",
+      "name": "openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "language": "C++",
+      "stars": 11324,
+      "forks": 3602,
+      "starsToday": 24,
+      "license": "Apache-2.0",
+      "topics": [
+        "ai",
+        "computer-vision",
+        "deep-learning",
+        "deploy-ai",
+        "diffusion-models",
+        "generative-ai",
+        "good-first-issue",
+        "inference"
+      ],
+      "homepage": "https://docs.openvino.ai",
+      "updatedAt": "2026-11-18T23:21:29Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "openvino",
+        "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 24 Star",
+          "主要使用 C++，当前累计 11,324 Star",
+          "仓库标注 Apache-2.0 许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    },
+    {
+      "rank": 14,
+      "fullName": "obra/superpowers",
+      "owner": "obra",
+      "name": "superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 321317,
+      "forks": 28555,
+      "starsToday": 822,
+      "license": "MIT",
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
+      "homepage": null,
+      "updatedAt": "2026-11-03T23:24:58Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "Superpowers：编程 Agent 技能流程",
+        "summary": "通过可组合技能与宿主安装入口，让编程 Agent 按需求讨论、设计、计划、测试和验证的阶段推进软件开发。",
+        "highlights": [
+          "为不同 Agent 宿主提供各自的安装方式",
+          "基础流程涵盖 brainstorm、计划、实施与验证",
+          "技能依赖宿主读取指令并触发，具体支持范围随宿主变化"
+        ],
+        "useCases": [
+          "为 Agent 开发任务建立一致流程",
+          "评估团队的测试与代码审查步骤"
+        ],
+        "audience": "编程 Agent 用户与研发团队",
+        "caution": "技能文本会影响 Agent 行为，安装前应审查指令与权限；项目自述的开发成效未经本页实测，流程成本也可能不适合短任务。",
+        "status": "draft",
+        "commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+        "researchedAt": "2026-10-28",
+        "workflow": [
+          "按宿主安装并检查技能目录",
+          "从明确需求和设计开始，再进入任务计划与实施",
+          "核对实际测试、审查及最终产物"
+        ],
+        "implementation": "README 将基础流程列为 brainstorming、writing-plans、执行计划、测试驱动开发及完成前验证；using-superpowers 技能通过宿主读取的指令要求加载相关技能。",
+        "sources": [
+          {
+            "label": "固定版本官方 README",
+            "url": "https://github.com/obra/superpowers/blob/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/README.md"
+          },
+          {
+            "label": "固定版本技能入口",
+            "url": "https://github.com/obra/superpowers/blob/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/skills/using-superpowers/SKILL.md"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 15,
+      "fullName": "affaan-m/ECC",
+      "owner": "affaan-m",
+      "name": "ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "stars": 306509,
+      "forks": 45121,
+      "starsToday": 1108,
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "homepage": "https://ecc.tools",
+      "updatedAt": "2026-11-17T06:41:46Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "ECC：编程 Agent 的流程与技能包",
+        "summary": "为 Claude Code、Codex 等编程 Agent 提供规划、测试、审查、记忆和安全检查的规则、技能、钩子与安装适配。适合为已有开发流程选择性加装能力。",
+        "highlights": [
+          "将 plan、test、implement、review、verify 串成可复用流程",
+          "提供专用 Agent、技能、规则和 AgentShield 扫描",
+          "各宿主的支持范围不同，需查看项目支持矩阵"
+        ],
+        "useCases": [
+          "给编程 Agent 配置团队开发规范",
+          "试用可复用的审查与验证流程"
+        ],
+        "audience": "使用编程 Agent 的开发者和团队",
+        "caution": "技能与钩子会进入 Agent 的执行环境，应先审查权限和安装来源；跨宿主能力并不完全一致。本页只阅读资料，未安装或测量效果。",
+        "status": "draft",
+        "commit": "25278e7d7b6cf6e6a4e7a6c8e10f14ff22f0eb5b",
+        "researchedAt": "2026-10-27",
+        "workflow": [
+          "从官方仓库核对宿主支持矩阵和安装方式",
+          "选择所需规则、技能和钩子并审查权限",
+          "在测试项目中检查生成差异与验证结果"
+        ],
+        "implementation": "README 将规则、技能、专用 Agent、钩子和记忆组织成开发流程，并区分 Claude 插件、Codex 与其他宿主的安装能力；这些是项目自述，未做运行验证。",
+        "sources": [
+          {
+            "label": "固定版本官方 README（资料依据）",
+            "url": "https://github.com/affaan-m/ECC/blob/25278e7d7b6cf6e6a4e7a6c8e10f14ff22f0eb5b/README.md"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 16,
+      "fullName": "DeanChensj/jiangshan-map",
+      "owner": "DeanChensj",
+      "name": "jiangshan-map",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 198 territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
+      "language": "JavaScript",
+      "stars": 7930,
+      "forks": 969,
+      "starsToday": 218,
+      "license": "GPL-3.0",
+      "topics": [
+        "ancient-china",
+        "cartography",
+        "china-map",
+        "chinese-history",
+        "classical-chinese-poetry",
+        "digital-humanities",
+        "gis",
+        "historical-atlas"
+      ],
+      "homepage": "https://deanchen.me/jiangshan-map/",
+      "updatedAt": "2026-11-19T00:45:39Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "jiangshan-map",
+        "summary": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 198 territory snapshots, ancient-to-modern place genealogy & classical poetry routes。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 218 Star",
+          "主要使用 JavaScript，当前累计 7,930 Star",
+          "仓库标注 GPL-3.0 许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    },
+    {
+      "rank": 17,
+      "fullName": "n8n-io/n8n",
+      "owner": "n8n-io",
+      "name": "n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "stars": 211073,
+      "forks": 61571,
+      "starsToday": 325,
+      "license": "NOASSERTION",
+      "topics": [
+        "ai",
+        "apis",
+        "automation",
+        "cli",
+        "data-flow",
+        "development",
+        "integration-framework",
+        "integrations"
+      ],
+      "homepage": "https://n8n.io",
+      "updatedAt": "2026-11-19T00:49:57Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "n8n",
+        "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 325 Star",
+          "主要使用 TypeScript，当前累计 211,073 Star",
+          "仓库标注 NOASSERTION 许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    },
+    {
+      "rank": 18,
+      "fullName": "solidjs/solid",
+      "owner": "solidjs",
+      "name": "solid",
+      "url": "https://github.com/solidjs/solid",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "language": "TypeScript",
+      "stars": 36582,
+      "forks": 1182,
+      "starsToday": 40,
+      "license": "MIT",
+      "topics": [
+        "declarative",
+        "fine-grained",
+        "javascript",
+        "jsx",
+        "performance",
+        "proxies",
+        "reactive",
+        "solid"
+      ],
+      "homepage": "https://solidjs.com",
+      "updatedAt": "2026-11-19T00:10:14Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "solid",
+        "summary": "A declarative, efficient, and flexible JavaScript library for building user interfaces.。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 40 Star",
+          "主要使用 TypeScript，当前累计 36,582 Star",
+          "仓库标注 MIT 许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    },
+    {
+      "rank": 19,
+      "fullName": "punkpeye/awesome-mcp-servers",
+      "owner": "punkpeye",
+      "name": "awesome-mcp-servers",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "description": "A collection of MCP servers.",
+      "language": null,
+      "stars": 98025,
+      "forks": 20354,
+      "starsToday": 53,
+      "license": "MIT",
+      "topics": [
+        "ai",
+        "mcp"
+      ],
+      "homepage": "https://glama.ai/mcp/servers",
+      "updatedAt": "2026-11-17T05:21:40Z",
+      "metadataStatus": "fresh",
+      "metadataCheckedAt": "2026-11-19T00:51:22.395Z",
+      "chinese": {
+        "title": "awesome-mcp-servers",
+        "summary": "A collection of MCP servers.。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。",
+        "highlights": [
+          "今日新增 53 Star",
+          "主要语言暂未识别，当前累计 98,025 Star",
+          "仓库标注 MIT 许可证"
+        ],
+        "useCases": [
+          "了解近期开发者关注方向",
+          "评估是否值得进一步试用或调研"
+        ],
+        "audience": "关注开源工具与技术趋势的开发者、研究者和产品团队",
+        "caution": "这是基于仓库公开元数据生成的中文整理，不代表项目方表述；采用前请核验 README、许可证、活跃度与安全边界。",
+        "status": "metadata"
+      }
+    }
+  ]
+}
