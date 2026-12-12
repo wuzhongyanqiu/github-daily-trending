@@ -103,7 +103,9 @@ export async function buildSnapshot({ html, editorial = {}, research = {}, previ
 
   const repositories = await Promise.all(parsed.map(async (item) => {
     const details = await fetchDetails(item.fullName).catch(() => null);
-    const prior = previous.repositories?.find(r => r.fullName === item.fullName);
+    const prior = previous.repositories?.find(r => r.fullName === item.fullName && r.metadataStatus !== 'unavailable');
+    // Snapshots from before per-repository checks only recorded the batch date.
+    const priorCheck = prior?.metadataCheckedAt ?? (prior && !prior.metadataStatus ? previous.generatedAt : null);
     const repo = {
       ...item,
       description: details?.description || item.description,
@@ -115,7 +117,7 @@ export async function buildSnapshot({ html, editorial = {}, research = {}, previ
       homepage: details ? details.homepage || null : prior?.homepage ?? null,
       updatedAt: details ? details.pushed_at || null : prior?.updatedAt ?? null,
       metadataStatus: details ? 'fresh' : prior ? 'stale' : 'unavailable',
-      metadataCheckedAt: details ? now.toISOString() : prior ? prior.metadataCheckedAt ?? previous.generatedAt ?? null : null,
+      metadataCheckedAt: details ? now.toISOString() : priorCheck ?? null,
     };
 
     const draft = research[item.fullName];
