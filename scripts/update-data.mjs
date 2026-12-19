@@ -56,10 +56,10 @@ function metadataEditorial(repo) {
   const stack = repo.language ? `主要使用 ${repo.language}` : '主要语言暂未识别';
   return {
     title: repo.name,
-    summary: `${subject}。该项目进入了今日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。`,
+    summary: `${subject}。该项目进入了当日 GitHub Trending，本条中文说明根据公开元数据整理，建议打开原仓库 README 核验具体能力与使用边界。`,
     highlights: [
-      `今日新增 ${repo.starsToday.toLocaleString('zh-CN')} Star`,
-      `${stack}，当前累计 ${repo.stars.toLocaleString('zh-CN')} Star`,
+      `当日新增 ${repo.starsToday.toLocaleString('zh-CN')} Star`,
+      `${stack}，快照累计 ${repo.stars.toLocaleString('zh-CN')} Star`,
       repo.license ? `仓库标注 ${repo.license} 许可证` : '公开元数据未识别到许可证',
     ],
     useCases: ['了解近期开发者关注方向', '评估是否值得进一步试用或调研'],

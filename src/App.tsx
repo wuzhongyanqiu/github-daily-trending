@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import {
   AlertTriangle,
   ArrowUpRight,
@@ -17,6 +17,7 @@ import {
   Users,
   X,
 } from 'lucide-react';
+import { formatDate, snapshotCopy, snapshotTime } from './snapshot-time.mjs';
 import type { EditorialStatus, TrendingSnapshot, TrendRepository } from './types';
 
 const statusLabels: Record<EditorialStatus, string> = {
@@ -29,24 +30,15 @@ function formatNumber(value: number) {
   return new Intl.NumberFormat('zh-CN', { notation: value >= 10_000 ? 'compact' : 'standard', maximumFractionDigits: 1 }).format(value);
 }
 
-function staleHours(value: string) {
-  return (Date.now() - new Date(value).getTime()) / 3_600_000;
-}
-
-function formatDate(value: string) {
-  return new Intl.DateTimeFormat('zh-CN', {
-    timeZone: 'Asia/Shanghai',
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-    hour: '2-digit',
-    minute: '2-digit',
-    hour12: false,
-  }).format(new Date(value));
-}
-
-function DetailPanel({ repo, onClose }: { repo: TrendRepository; onClose: () => void }) {
-  return (
+function DetailPanel({ repo, onClose, compact }: { repo: TrendRepository; onClose: () => void; compact: boolean }) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  useLayoutEffect(() => {
+    const element = dialog.current;
+    if (!element) return;
+    element.showModal();
+    return () => element.close();
+  }, [compact]);
+  const panel = (
     <aside className="detail-panel" aria-label={`${repo.fullName} 中文详情`}>
       <div className="detail-heading">
         <div>
@@ -61,8 +53,8 @@ function DetailPanel({ repo, onClose }: { repo: TrendRepository; onClose: () => 
       </div>
 
       <div className="fact-strip" aria-label="项目数据">
-        <div><strong>#{repo.rank}</strong><span>今日排名</span></div>
-        <div><strong>+{formatNumber(repo.starsToday)}</strong><span>今日 Star</span></div>
+        <div><strong>#{repo.rank}</strong><span>当日排名</span></div>
+        <div><strong>+{formatNumber(repo.starsToday)}</strong><span>当日 Star</span></div>
         <div><strong>{formatNumber(repo.stars)}</strong><span>累计 Star</span></div>
         <div><strong>{formatNumber(repo.forks)}</strong><span>Fork</span></div>
       </div>
@@ -109,7 +101,7 @@ function DetailPanel({ repo, onClose }: { repo: TrendRepository; onClose: () => 
 
       <section>
         <h3>技术与许可</h3>
-        {repo.metadataStatus && repo.metadataStatus !== 'fresh' && <p className="caution">本次仓库 API 未完整返回；许可等字段{repo.metadataStatus === 'stale' ? '沿用之前记录' : '暂缺'}，不代表今日已核验。</p>}
+        {repo.metadataStatus && repo.metadataStatus !== 'fresh' && <p className="caution">本次仓库 API 未完整返回；许可等字段{repo.metadataStatus === 'stale' ? '沿用之前记录' : '暂缺'}，不代表当日已核验。</p>}
         <dl className="metadata-grid">
           <div><dt>主要语言</dt><dd>{repo.language || '未识别'}</dd></div>
           <div><dt>许可证</dt><dd>{repo.license === 'NOASSERTION' || !repo.license ? '需进一步核验' : repo.license}</dd></div>
@@ -127,9 +119,16 @@ function DetailPanel({ repo, onClose }: { repo: TrendRepository; onClose: () => 
       </div>
     </aside>
   );
+  return compact
+    ? <dialog ref={dialog} className="detail-dialog" aria-label={repo.fullName} onCancel={onClose}>{panel}</dialog>
+    : panel;
 }
 
+const compactLayout = window.matchMedia('(max-width: 1100px)');
+
 function App() {
+  const [compact, setCompact] = useState(compactLayout.matches);
+  const [now, setNow] = useState(Date.now);
   const [snapshot, setSnapshot] = useState<TrendingSnapshot | null>(null);
   const [error, setError] = useState('');
   const [query, setQuery] = useState('');
@@ -138,9 +137,25 @@ function App() {
   const [selectedName, setSelectedName] = useState('');
 
   useEffect(() => {
+    const timer = window.setInterval(() => setNow(Date.now()), 60_000);
+    const update = () => {
+      setCompact(compactLayout.matches);
+      if (compactLayout.matches) setSelectedName('');
+    };
+    compactLayout.addEventListener('change', update);
+    return () => {
+      compactLayout.removeEventListener('change', update);
+      window.clearInterval(timer);
+    };
+  }, []);
+
+  useEffect(() => {
     const apply = (data: TrendingSnapshot) => {
-      setSnapshot(data);
-      setSelectedName(window.matchMedia('(min-width: 721px)').matches ? data.repositories[0]?.fullName || '' : '');
+      if (!Array.isArray(data?.repositories) || !data.repositories.length) {
+        setError('本次快照没有可用的榜单记录。');
+        return;
+      }
+      setSnapshot({ ...data, repositories: data.repositories.map(snapshotCopy) });
     };
 
     // 单文件构建：file:// 双击打开时 fetch 会被浏览器拦截（协议/CORS），改用构建期内联快照
@@ -174,33 +189,41 @@ function App() {
       .sort((a, b) => sort === 'rank' ? a.rank - b.rank : b.starsToday - a.starsToday);
   }, [snapshot, query, language, sort]);
 
-  const selected = selectedName ? repositories.find((repo) => repo.fullName === selectedName) || repositories[0] || null : null;
+  const selected = repositories.find((repo) => repo.fullName === selectedName) ?? (compact ? null : repositories[0]);
   const totalStarsToday = snapshot?.repositories.reduce((sum, repo) => sum + repo.starsToday, 0) || 0;
   const reviewedCount = snapshot?.repositories.filter((repo) => repo.chinese.status === 'reviewed').length || 0;
   const metadataFailures = snapshot?.repositories.filter(repo => repo.metadataStatus !== 'fresh') || [];
   const pendingResearch = snapshot?.repositories.filter(repo => !repo.chinese.workflow?.length || !/^[a-f0-9]{40}$/.test(repo.chinese.commit || '') || !repo.chinese.sources?.length) || [];
 
   if (error) return <main className="state-page"><AlertTriangle size={28} /><h1>无法打开看板</h1><p>{error}</p></main>;
-  if (!snapshot) return <main className="state-page"><Github size={28} /><h1>正在载入今日趋势</h1></main>;
+  if (!snapshot) return <main className="state-page"><Github size={28} /><h1>正在载入趋势快照</h1></main>;
+
+  const { label, warning } = snapshotTime(snapshot.generatedAt, now);
+  const partial = snapshot.status === 'partial' || metadataFailures.length > 0;
 
   return (
     <div className="app-shell">
       <header className="topbar">
         <div className="brand"><span className="brand-mark"><Github size={22} /></span><div><strong>GitHub 每日趋势观察</strong><small>Daily Trending · 中文编审</small></div></div>
-        <div className="source-state"><span className={staleHours(snapshot.generatedAt) > 30 ? 'stale' : ''} title={staleHours(snapshot.generatedAt) > 30 ? '每日刷新任务未按时完成，请检查 github-daily-trending-update 任务或 GitHub 网络连通性' : undefined}><span className="live-dot" />数据快照 {formatDate(snapshot.generatedAt)}{staleHours(snapshot.generatedAt) > 30 && <b className="stale-badge">已 {Math.floor(staleHours(snapshot.generatedAt))} 小时未更新</b>}</span><a href={snapshot.source} target="_blank" rel="noreferrer">GitHub Trending<ExternalLink size={13} /></a></div>
+        <div className="source-state"><a href={snapshot.source} target="_blank" rel="noreferrer">GitHub Trending<ExternalLink size={13} /></a></div>
       </header>
 
       <main>
-        <section className={`coverage-band ${snapshot.status === 'partial' || metadataFailures.length ? 'partial' : ''}`} aria-label="数据覆盖与核验状态">
-          <div><span className="coverage-eyebrow">来源与研究覆盖</span><strong>{snapshot.status === 'partial' || metadataFailures.length ? '本轮采集不完整，部分字段沿用旧记录' : '榜单与仓库元数据已采集'}</strong><p>快照 {formatDate(snapshot.generatedAt)}（北京时间）{staleHours(snapshot.generatedAt) > 30 ? ` · 已 ${Math.floor(staleHours(snapshot.generatedAt))} 小时未刷新` : ''}。仅覆盖 GitHub Trending 日榜，资料阅读不代表功能实测。</p></div>
+        <section className={`coverage-band ${partial || warning ? 'partial' : ''}`} aria-label="数据覆盖与核验状态">
+          <div>
+            <span className="coverage-eyebrow">日榜快照 · {label}（北京时间）</span>
+            <strong>{partial ? '采集不完整，部分元数据待复核' : '榜单与仓库元数据已采集'}</strong>
+            {warning && <span className="stale-badge" role="status">{warning}</span>}
+            <p>排名与新增 Star 均为快照当日数据。固定版本研究仅代表资料阅读。</p>
+          </div>
           <dl><div><dt>{snapshot.repositories.length - metadataFailures.length}/{snapshot.repositories.length}</dt><dd>本轮元数据完整</dd></div><div><dt>{snapshot.repositories.length - pendingResearch.length}/{snapshot.repositories.length}</dt><dd>已有固定版本研究</dd></div></dl>
           {(metadataFailures.length > 0 || pendingResearch.length > 0) && <details><summary>查看待处理资料</summary>{metadataFailures.length > 0 && <p>元数据未完整返回：{metadataFailures.map(repo => repo.fullName).join('、')}。详情页保留上次核验日期。</p>}{pendingResearch.length > 0 && <p>待补研究：{pendingResearch.map(repo => repo.fullName).join('、')}。</p>}</details>}
         </section>
         <section className="overview-band">
-          <div><span className="eyebrow">TODAY'S OPEN SOURCE SIGNAL</span><h1>今天，开发者在关注什么？</h1><p>把 GitHub 热门榜从英文项目列表，整理成可快速判断价值、用途与采用风险的中文技术观察。</p></div>
+          <div><span className="eyebrow">GITHUB TRENDING</span><h1>开发者在关注什么？</h1><p>把 GitHub 热门榜从英文项目列表，整理成可快速判断价值、用途与采用风险的中文技术观察。</p></div>
           <dl>
             <div><dt>{snapshot.repositories.length}</dt><dd>上榜项目</dd></div>
-            <div><dt>+{formatNumber(totalStarsToday)}</dt><dd>今日新增 Star</dd></div>
+            <div><dt>+{formatNumber(totalStarsToday)}</dt><dd>当日新增 Star</dd></div>
             <div><dt>{languages.length}</dt><dd>主要语言</dd></div>
             <div><dt>{reviewedCount}</dt><dd>人工编审</dd></div>
           </dl>
@@ -213,15 +236,15 @@ function App() {
             <button type="button" className={sort === 'rank' ? 'active' : ''} aria-pressed={sort === 'rank'} onClick={() => setSort('rank')}>榜单顺序</button>
             <button type="button" className={sort === 'stars' ? 'active' : ''} aria-pressed={sort === 'stars'} onClick={() => setSort('stars')}>新增 Star</button>
           </div>
-          <span className="result-count">{repositories.length} 个结果</span>
+          <span className="result-count" role="status">{repositories.length} 个结果</span>
         </section>
 
         <section className="workspace">
           <div className="ranking-panel">
-            <div className="ranking-head"><span>排名 / 项目</span><span>语言</span><span>今日</span><span></span></div>
+            <div className="ranking-head"><span>排名 / 项目</span><span>语言</span><span>当日</span><span></span></div>
             <div className="ranking-list">
               {repositories.map((repo) => (
-                <button type="button" className={`repo-row ${selected?.fullName === repo.fullName ? 'selected' : ''}`} key={repo.fullName} onClick={() => setSelectedName(repo.fullName)}>
+                <button type="button" aria-pressed={selected?.fullName === repo.fullName} aria-haspopup={compact ? 'dialog' : undefined} className={`repo-row ${selected?.fullName === repo.fullName ? 'selected' : ''}`} key={repo.fullName} onClick={() => setSelectedName(repo.fullName)}>
                   <span className="rank-number">{String(repo.rank).padStart(2, '0')}</span>
                   <span className="repo-identity"><strong>{repo.chinese.title}</strong><small>{repo.fullName}{repo.metadataStatus !== 'fresh' && <em className="metadata-warning">资料待复核</em>}</small><span>{repo.chinese.summary}</span></span>
                   <span className="language-cell"><i />{repo.language || '未知'}</span>
@@ -232,7 +255,7 @@ function App() {
               {repositories.length === 0 && <div className="empty-results"><Search size={24} /><strong>没有匹配的项目</strong><span>换一个关键词或语言试试。</span></div>}
             </div>
           </div>
-          {selected && <DetailPanel repo={selected} onClose={() => setSelectedName('')} />}
+          {selected && <DetailPanel key={selected.fullName} compact={compact} repo={selected} onClose={() => setSelectedName('')} />}
         </section>
       </main>
 
