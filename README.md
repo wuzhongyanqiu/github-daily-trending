@@ -24,10 +24,10 @@ Star 热度不等于项目质量、安全性或可维护性。采用任何项目
 
 ## 本地运行
 
-需要 Node.js 22+。
+开发与构建使用 Node.js 22.12 以上的 22.x 版本和 npm。按锁文件安装 Vite 8、React 插件 6 与 TypeScript 7。只检查现有快照时直接执行 `npm test` 和 `npm run build`，跳过数据更新。
 
 ```bash
-npm install
+npm ci --include=dev
 npm run update
 npm run dev
 ```
